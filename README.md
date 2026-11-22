@@ -1,6 +1,6 @@
 # Eve's Murmur
 
-A lightweight Windows app for hearing your own microphone in your headphones. Select your microphone and headphones, then click **Start monitoring**. The slider adjusts the monitoring volume. Use **Mute output** to silence playback while keeping the microphone level meter active. Click **Stop monitoring** to change devices or release the microphone.
+A lightweight Windows app for hearing your own microphone in your headphones (voice monitoring). Select your microphone and headphones, then click **Start monitoring**. The slider adjusts the monitoring volume. Use **Mute output** to silence playback while keeping the microphone level meter active. Click **Stop monitoring** to change devices or release the microphone.
 
 The app remembers your devices, volume, and mute setting when you close it. Monitoring starts off each time you open the app. Choose the output your headphones are physically connected to. Use **Test output** to play a short tone through that device before turning on the microphone.
 
