@@ -1,18 +1,22 @@
 # Eve's Murmur
 
-A lightweight Windows app for hearing your own microphone in your headphones (voice monitoring). Select your microphone and headphones, then click **Start monitoring**. The slider adjusts the monitoring volume. Use **Mute output** to silence playback while keeping the microphone level meter active. Click **Stop monitoring** to change devices or release the microphone.
+I made Eve's Murmur to hear my own microphone through my headphones on Windows. It lets you choose the input and output devices separately, test the output, and adjust what you hear without changing the microphone input level.
 
-The app remembers your devices, volume, and mute setting when you close it. Monitoring starts off each time you open the app. Choose the output your headphones are physically connected to. Use **Test output** to play a short tone through that device before turning on the microphone.
+## Get started
+
+1. Download the Windows x64 ZIP from [GitHub Releases](https://github.com/evelinasikorska/evemurmur/releases/latest), extract it, and run `eves-murmur.exe`.
+2. Select your microphone and the output your headphones are connected to. Use **Test output** to play a short tone through that device.
+3. Select **Start monitoring** and adjust the monitoring volume. **Mute output** silences playback while the microphone meter stays active. **Stop monitoring** releases the devices so you can switch them.
+
+Eve's Murmur remembers your devices, volume, and mute setting. Monitoring is off each time you launch the app. The delay you hear depends on the Windows audio buffers, driver, and headphones.
 
 ## Using it with OBS
 
-Eve's Murmur uses WASAPI shared mode, so OBS can access the microphone at the same time if the driver supports it. If OBS captures your entire headphone output through **Desktop Audio** or **Audio Output Capture**, your monitored voice can be included in the stream or recording. For private monitoring, choose a headphone output OBS does not capture, or capture the apps you want individually and disable full-device capture. [OBS Application Audio Capture Guide](https://obsproject.com/kb/application-audio-capture-guide).
+Eve's Murmur uses WASAPI shared mode, which allows OBS to use the same microphone if the driver supports it. If OBS captures the entire headphone output through **Desktop Audio** or **Audio Output Capture**, your monitored voice can go into the stream or recording. To keep it out of the mix, choose an output OBS does not capture, or use per-app audio capture and disable full-device capture. See the [OBS Application Audio Capture Guide](https://obsproject.com/kb/application-audio-capture-guide).
 
-Latency depends on Windows audio buffers, the driver, and the headphones.
+## Build from source
 
-## Building from source
-
-Install Rust for Windows and the MSVC Build Tools. From the repository root, run the following command.
+Install Rust for Windows with the MSVC toolchain and Visual Studio Build Tools with the C++ workload. Run this from the repository root:
 
 ```powershell
 cargo build --release --locked
